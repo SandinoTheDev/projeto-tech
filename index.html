@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Tecnologia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="cabecalho-fixo">
+        <nav class="menu-navegacao">
+            <div class="container">
+                <h1 class="titulo-portal">Portal de Tecnologia</h1>
+                <ul class="lista-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#redes">Redes</a></li>
+                    <li><a href="#servidores">Servidores</a></li>
+                    <li><a href="#cloud">Cloud</a></li>
+                    <li><a href="#devops">DevOps</a></li>
+                    <li><a href="#ciberseguranca">Cibersegurança</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="conteudo-principal">
+        <section id="home" class="secao-hero">
+            <div class="container">
+                <h2 class="titulo-hero">Ecossistema de Infraestrutura Global</h2>
+                <p class="paragrafo-hero">A convergência entre hardware e software redefine os limites da infraestrutura digital. Desde os data centers hiper-escaláveis até as redes de borda inteligentes, cada componente interage em um ecossistema complexo onde a eficiência computacional, a latência mínima e a segurança inquebrável formam a base de sistemas resilientes. Este portal mergulha nas profundezas técnicas, oferecendo insights sobre protocolos avançados, virtualização de ponta e estratégias de nuvem que moldam o futuro da engenharia de sistemas.</p>
+            </div>
+        </section>
+
+        <section id="redes" class="mega-secao-redes">
+            <div class="container">
+                <h2 class="titulo-secao">Redes Avançadas</h2>
+                <article class="artigo-detalhado">
+                    <h3>Protocolos de Roteamento</h3>
+                    <p>BGP (Border Gateway Protocol) gerencia roteamento entre sistemas autônomos na Internet, utilizando atributos como AS path e comunidades para controle de tráfego. OSPF (Open Shortest Path First) calcula rotas dinâmicas em redes IP, dividindo áreas para escalabilidade e usando algoritmos SPF para convergência rápida. Ambos suportam MPLS e segmentação de rede para otimização de performance.</p>
+                    <h3>Infraestrutura Física</h3>
+                    <p>Fibra óptica monomodo e multimodo transmite dados a velocidades de até 100Gbps, com GPON (Gigabit Passive Optical Network) distribuindo largura de banda em redes passivas. Cablagem estruturada segue padrões TIA/EIA, com categorias 6A e 7 suportando PoE++ para dispositivos IoT. Switches gerenciados e uplinks redundantes garantem alta disponibilidade em topologias spine-leaf.</p>
+                    <h3>Redes Sem Fio de Alta Performance</h3>
+                    <p>Wi-Fi 6 (802.11ax) oferece MU-MIMO, OFDMA e BSS Coloring para densidade de dispositivos elevada, alcançando 9.6Gbps teóricos. 5G NR suporta mmWave para baixa latência e alta throughput, com slicing de rede para casos de uso específicos. Integração com SDN permite orquestração dinâmica de recursos sem fio.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="servidores" class="dominio-servidores">
+            <div class="container">
+                <h2 class="titulo-secao">Servidores e Virtualização</h2>
+                <article class="artigo-detalhado">
+                    <h3>Ubuntu Server e Administração Unix-like</h3>
+                    <p>Ubuntu Server LTS fornece kernel Linux estável com systemd para gerenciamento de serviços, apt para pacotes e snap para aplicações containerizadas. Administração inclui configuração de SSH hardening, firewall UFW, monitoramento com Prometheus e automação via Ansible. Suporte a ZFS para storage avançado e LXD para containers leves.</p>
+                    <h3>Virtualização Moderna</h3>
+                    <p>Proxmox VE integra KVM e LXC em uma plataforma open-source, com web UI para gerenciamento de clusters e backup integrado. VMware vSphere oferece vMotion para migração ao vivo, DRS para balanceamento de carga e NSX para SDN. Ambos suportam nested virtualization e integração com nuvens híbridas.</p>
+                    <h3>Docker e Containers</h3>
+                    <p>Docker containeriza aplicações em imagens leves, isolando processos via namespaces e cgroups. Orquestração com Kubernetes gerencia deployments, scaling e networking overlay. Benefícios incluem portabilidade, eficiência de recursos e CI/CD pipelines, com segurança através de seccomp e AppArmor.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="cloud" class="triangulo-nuvem">
+            <div class="container">
+                <h2 class="titulo-secao">Cloud Computing</h2>
+                <div class="grade-nuvem">
+                    <div class="card-nuvem">
+                        <h3>AWS (Amazon Web Services)</h3>
+                        <p>EC2 oferece instâncias virtuais escaláveis com tipos otimizados para compute, memory e storage. S3 armazena objetos com versioning e lifecycle policies. Lambda executa código serverless em resposta a eventos. RDS gerencia bancos relacionais com Aurora para alta performance.</p>
+                    </div>
+                    <div class="card-nuvem">
+                        <h3>GCP (Google Cloud)</h3>
+                        <p>Compute Engine fornece VMs customizáveis com persistent disks e auto-scaling. BigQuery analisa petabytes de dados com SQL. Anthos orquestra workloads híbridas e multi-cloud, integrando Kubernetes e Istio para service mesh.</p>
+                    </div>
+                    <div class="card-nuvem">
+                        <h3>Azure</h3>
+                        <p>Active Directory gerencia identidades e acessos em nuvem. Azure Functions executa código event-driven com bindings. Instâncias virtuais suportam Windows/Linux com Azure Resource Manager para infraestrutura como código.</p>
+                    </div>
+                </div>
+                <h3>Comparação de Serviços</h3>
+                <table class="tabela-comparacao">
+                    <thead>
+                        <tr>
+                            <th>Serviço</th>
+                            <th>AWS</th>
+                            <th>GCP</th>
+                            <th>Azure</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Compute</td>
+                            <td>EC2</td>
+                            <td>Compute Engine</td>
+                            <td>VMs</td>
+                        </tr>
+                        <tr>
+                            <td>Storage</td>
+                            <td>S3</td>
+                            <td>Cloud Storage</td>
+                            <td>Blob Storage</td>
+                        </tr>
+                        <tr>
+                            <td>Serverless</td>
+                            <td>Lambda</td>
+                            <td>Cloud Functions</td>
+                            <td>Functions</td>
+                        </tr>
+                        <tr>
+                            <td>Database</td>
+                            <td>RDS</td>
+                            <td>Cloud SQL</td>
+                            <td>SQL Database</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="devops" class="secao-devops">
+            <div class="container">
+                <h2 class="titulo-secao">DevOps e Automação</h2>
+                <article class="artigo-detalhado">
+                    <p>DevOps integra desenvolvimento e operações através de pipelines CI/CD, com ferramentas como Jenkins, GitLab CI e GitHub Actions automatizando builds, testes e deployments. Infraestrutura como código usa Terraform e Ansible para provisionamento declarativo. Monitoramento com ELK Stack e observabilidade via OpenTelemetry garantem performance e confiabilidade.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="ciberseguranca" class="secao-ciberseguranca">
+            <div class="container">
+                <h2 class="titulo-secao">Cibersegurança</h2>
+                <article class="artigo-detalhado">
+                    <h3>Estratégias contra Ransomware e DDoS</h3>
+                    <p>Backups imutáveis e air-gapped previnem criptografia. Mitigação DDoS usa scrubbing centers e rate limiting. Zero Trust Architecture verifica cada acesso, independente de localização, com MFA e micro-segmentação.</p>
+                    <h3>Firewalls e VPNs</h3>
+                    <p>NGFW (Next-Generation Firewalls) inspecionam aplicações e usuários, com IPS e sandboxing. VPNs IPsec estabelecem túneis criptografados, enquanto WireGuard oferece performance superior com criptografia moderna.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape-portal">
+        <div class="container">
+            <div class="grade-rodape">
+                <div class="secao-rodape">
+                    <h3>Engenharia de Sistemas</h3>
+                    <p>Maputo, Moçambique</p>
+                </div>
+                <div class="secao-rodape">
+                    <h3>Conecte-se</h3>
+                    <ul>
+                        <li><a href="https://github.com/SandinoTheDev">GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/sandino-januario-427384387">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="direitos">&copy; 2026 Portal de Tecnologia. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
